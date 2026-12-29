@@ -58,7 +58,7 @@ Ce repository est une ressource pratique pour les professionnels, recruteurs et 
 
 1. Cloner ce repository :
    ```bash
-   git clone [https://github.com/b0deweb/Sql-Data-Warehouse.git](https://github.com/b0deweb/Sql-Data-Warehouse.git)
+   git clone [https://github.com/b0deweb/Sql-Data-Warehouse.git](https://github.com/BadrM0urafiq/Sql-Data-Warehouse.git)
    ```
 2. Démarrer l'instance **SQL Server** dans un conteneur **Docker**.
 3. Ouvrir le projet dans **VS Code** et se connecter au serveur SQL Server (par exemple via l'extension SQL Server / MSSQL).
@@ -82,7 +82,7 @@ Curieux et orienté impact métier, j'aime transformer des données brutes en in
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/badr-mourafiq)
 [![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://beneficial-arrow-dca.notion.site/Data-Warehouse-Project-439a8471ecb98080a23fe061d4303332?source=copy_link)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b0deweb)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BadrM0urafiq)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mourafiqbadr@gmail.com)
 
 ---
